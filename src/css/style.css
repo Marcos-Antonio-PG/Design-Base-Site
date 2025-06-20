@@ -23,7 +23,7 @@ body{
     justify-content: center;
     border: 3px solid #1c1c1c;
     width: 15vw;
-    height: 80vh;
+    height: 82vh;
     overflow: auto;
 }
 
@@ -43,7 +43,7 @@ body{
     background-color: #848484;
     margin: 2.5px;
     width: 85vw;
-    height: 80vh;
+    height: 82vh;
     justify-self: flex-end;
     border: #1c1c1c solid 3px;
 }
@@ -64,5 +64,18 @@ body{
 
 .main-header-subtitle{
     font-size: 20px;
+}
+
+.rodape{
+    background-color: #848484;
+    border:3px solid #1c1c1c;
+    height: 8vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.rodape-content{
+    color:#fff;
 }
 
