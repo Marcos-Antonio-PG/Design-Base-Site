@@ -4,9 +4,33 @@ body{
 }
 
 .cabecalho{
+    margin:2.5px;
+    height: 8vh;
     color:#fff;
     display: flex;
     justify-content: center;
+    align-items: center;
     background-color: #848484;
     border: 3px solid #1c1c1c;
+}
+
+.left-sidebar{
+    margin: 2.5px;
+    background-color: #848484;
+    color: #fff;
+    display: flex;
+    justify-items: flex-start;
+    justify-content: center;
+    border: 3px solid #1c1c1c;
+    width: 200px;
+    height: 80vh;
+    overflow: auto;
+}
+
+.left-sidebar::-webkit-scrollbar{
+    display: none;
+}
+
+.left-sidebar-content{
+    margin-left: 5px;
 }
